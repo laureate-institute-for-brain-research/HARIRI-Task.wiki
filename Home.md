@@ -87,6 +87,32 @@ The actual images can be purchases form this [link](https://www.humintell.com/pr
 Once you have these images, place them in `Hariri/media/` directory.
 The file tree of these images should like this:
 ```
+Hariri/
+└── media/
+    ├── anger1cm.bmp
+    ├── anger2cm.bmp
+    ├── anger3cf.bmp
+    ├── anger4cf.bmp
+    ├── anger5jm.bmp
+    ├── anger6jm.bmp
+    ├── anger7jf.bmp
+    ├── anger8jf.bmp
+    ├── fear1cm.bmp
+    ├── fear2cm.bmp
+    ├── fear3cf.bmp
+    ├── fear4cf.bmp
+    ├── fear5jm.bmp
+    ├── fear6jm.bmp
+    ├── fear7jf.bmp
+    ├── fear8jf.bmp
+    ├── happy1cm.bmp
+    ├── happy2cm.bmp
+    ├── happy3cf.bmp
+    ├── happy4cf.bmp
+    ├── happy5jm.bmp
+    ├── happy6jm.bmp
+    ├── happy7jf.bmp
+    └── happy8jf.bmp
 
 ```
 
