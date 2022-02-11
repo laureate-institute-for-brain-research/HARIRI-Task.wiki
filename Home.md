@@ -6,6 +6,7 @@
 - [Running the task](#Running-the-task)
 - [Button Mapping](#Button-Mapping)
 - [Data Location](#Data-Location)
+- [Placeholder Images](#Placeholder-Images)
 - [Help](#Help)
 
 ## Hardware
@@ -77,6 +78,11 @@ Green - 'g' key
 ## Data Location
 Default data location will be in the `C:\StimToolData\` folder.
 You may also change this location by setting the **output_dir** configuration in each of the corresponding .PARAMS file.
+
+
+## Placeholder Images
+The image media files for this task uses emoji faces as place holder images.
+The actual images can be purchases form this [link](https://www.humintell.com/product/jacfee-japanese-and-caucasian-facial-expressions-of-emotion/).
 
 ## Help
 If you still need additional help. Submit an issue ticket or email me at [jtouthang@libr.net](jtouthang@libr.net)
