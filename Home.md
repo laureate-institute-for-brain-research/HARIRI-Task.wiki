@@ -84,5 +84,13 @@ You may also change this location by setting the **output_dir** configuration in
 The image media files for this task uses emoji faces as place holder images.
 The actual images can be purchases form this [link](https://www.humintell.com/product/jacfee-japanese-and-caucasian-facial-expressions-of-emotion/).
 
+Once you have these images, place them in `Hariri/media/` directory.
+The file tree of these images should like this:
+```
+
+```
+
+You may also contact us for help.
+
 ## Help
 If you still need additional help. Submit an issue ticket or email me at [jtouthang@libr.net](jtouthang@libr.net)
