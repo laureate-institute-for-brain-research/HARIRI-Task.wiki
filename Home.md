@@ -39,6 +39,7 @@
 If you don't have a button box, use the keyboard mappings to press your response.
 These button mappings are different for each session and each handedness.
 
+---
 HARIRI_Practice_RIGHT_ButtonBoX_T1.TL ButtonMapping:
 
 Use HARIRI_Practice_RIGHT_ButtonBoX_T1.PARAMS file to make changes
@@ -47,7 +48,7 @@ Blue - 1 key
 Yellow - 2 key
 Green - 3 key
 ```
-
+---
 HARIRI_Practice_LEFT_ButtonBoX_T1.TL ButtonMapping:
 
 Use HARIRI_Practice_LEFT_ButtonBoX_T1.PARAMS file to make changes
@@ -56,7 +57,7 @@ Red - 4 key
 Green - 3 key
 Yellow - 2 key
 ```
-
+---
 HARIRI_ScanSession_RIGHT_ButtonBoX_T1.TL ButtonMapping:
 
 Use HARIRI_ScanSession_RIGHT_ButtonBoX_T1.PARAMS file to make changes
@@ -65,7 +66,7 @@ Blue - 'b' key
 Yellow - 'y' key
 Green - 'g' key
 ```
-
+---
 HARIRI_ScanSession_RIGHT_ButtonBoX_T1.TL ButtonMapping:
 
 Use HARIRI_ScanSession_RIGHT_ButtonBoX_T1.PARAMS file to make changes
